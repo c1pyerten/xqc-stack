@@ -1,0 +1,17 @@
+{
+  "name": "xqc-stack",
+  "owner": {
+    "name": "xblymmx"
+  },
+  "metadata": {
+    "description": "Self-hosted marketplace for xqc-stack (Yell-Driven Development agent skill suite)"
+  },
+  "plugins": [
+    {
+      "name": "xqc-stack",
+      "source": "./",
+      "description": "Yell-Driven Development (YDD) agent skill suite for high-concurrency multi-department swarming, idle-agent oversight, zero-jargon VCS checkpoints, and rapid scope pivots.",
+      "version": "1.0.0"
+    }
+  ]
+}

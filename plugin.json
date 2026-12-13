@@ -1,0 +1,37 @@
+{
+  "name": "xqc-stack",
+  "version": "1.0.0",
+  "description": "Yell-Driven Development (YDD) agent skill suite for high-concurrency multi-department swarming, idle-agent oversight, zero-jargon VCS checkpoints, and rapid scope pivots.",
+  "author": {
+    "name": "xblymmx",
+    "url": "https://github.com/c1pyerten"
+  },
+  "homepage": "https://github.com/c1pyerten/xqc-stack",
+  "repository": "https://github.com/c1pyerten/xqc-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ydd",
+    "swarm",
+    "orchestration",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "xqc-stack",
+    "shortDescription": "Yell-Driven Development (YDD) agent skill suite",
+    "longDescription": "Open-source agent skill suite formalizing Yell-Driven Development (YDD): high-concurrency multi-department swarming, idle-agent oversight, zero-jargon Git checkpoints, glaring defect triage, and rapid mid-flight scope pivots.",
+    "developerName": "xblymmx",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/c1pyerten/xqc-stack",
+    "defaultPrompt": [
+      "Run /xqc-mode to split this task into parallel divisions and ship it fast.",
+      "Use /are-you-braindead to find and fix the top 3 glaring bugs right now.",
+      "Run /do-the-git-thing to safely checkpoint my progress without Git jargon."
+    ]
+  }
+}

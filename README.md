@@ -63,7 +63,29 @@ Modern engineering stacks such as `gstack` (executive review discipline) and `ps
 
 ## Installation
 
-### Via `skills.sh` CLI (Recommended)
+### Via Claude Code Plugin Marketplace
+
+One-step install (Claude Code >= 2.1.275):
+
+```text
+/plugin install xqc-stack --marketplace c1pyerten/xqc-stack
+```
+
+Or add the marketplace first and install:
+
+```text
+/plugin marketplace add c1pyerten/xqc-stack
+/plugin install xqc-stack@xqc-stack
+```
+
+### Via Codex Plugin Marketplace
+
+```bash
+codex plugin marketplace add c1pyerten/xqc-stack
+codex plugin add xqc-stack@xqc-stack
+```
+
+### Via `skills.sh` CLI
 
 Install the entire `xqc-stack` suite across supported agents:
 
@@ -107,6 +129,13 @@ npx skills add c1pyerten/xqc-stack --skill chat-told-me-so
 xqc-stack/
 ├── README.md
 ├── LICENSE
+├── plugin.json
+├── .claude-plugin/
+│   ├── plugin.json
+│   └── marketplace.json
+├── .agents/
+│   └── plugins/
+│       └── marketplace.json
 └── skills/
     ├── xqc-mode/
     │   ├── SKILL.md
@@ -146,6 +175,30 @@ xqc-stack/
 ---
 
 ### 快速安装
+
+#### Claude Code 插件市场
+
+一步安装（Claude Code >= 2.1.275）：
+
+```text
+/plugin install xqc-stack --marketplace c1pyerten/xqc-stack
+```
+
+或先添加市场再安装：
+
+```text
+/plugin marketplace add c1pyerten/xqc-stack
+/plugin install xqc-stack@xqc-stack
+```
+
+#### Codex 插件市场
+
+```bash
+codex plugin marketplace add c1pyerten/xqc-stack
+codex plugin add xqc-stack@xqc-stack
+```
+
+#### `skills.sh` CLI
 
 通过 `skills.sh` 官方 CLI 一键安装全套技能：
 

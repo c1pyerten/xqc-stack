@@ -1,0 +1,19 @@
+{
+  "name": "xqc-stack",
+  "version": "1.0.0",
+  "description": "Yell-Driven Development (YDD) agent skill suite for high-concurrency multi-department swarming, idle-agent oversight, zero-jargon VCS checkpoints, and rapid scope pivots.",
+  "author": {
+    "name": "xblymmx",
+    "url": "https://github.com/c1pyerten"
+  },
+  "homepage": "https://github.com/c1pyerten/xqc-stack",
+  "repository": "https://github.com/c1pyerten/xqc-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ydd",
+    "swarm",
+    "orchestration",
+    "workflow"
+  ]
+}
